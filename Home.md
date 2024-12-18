@@ -1,4 +1,4 @@
-# 📁Pednev Wiki
+# 📁Pednev 위키
 
 ## 01 소개
 
